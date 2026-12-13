@@ -1224,7 +1224,7 @@ function runTestWeakeningRules(files) {
 }
 
 // src/analyzer.ts
-var PRSIGNAL_VERSION = "0.1.0";
+var PRSIGNAL_VERSION = "0.1.1";
 var SEVERITY_ORDER = {
   critical: 0,
   high: 1,

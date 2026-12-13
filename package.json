@@ -1,6 +1,6 @@
 {
   "name": "prsignal",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-LLM deterministic PR signal analyzer and anti-slop quality gate for open-source maintainers (CLI + GitHub Action).",
   "keywords": [
     "github-action",

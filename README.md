@@ -1,5 +1,9 @@
 # prsignal
 
+[![CI](https://github.com/95xp4qk8y5-code/prsignal/actions/workflows/ci.yml/badge.svg)](https://github.com/95xp4qk8y5-code/prsignal/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/95xp4qk8y5-code/prsignal)](https://github.com/95xp4qk8y5-code/prsignal/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 **Zero-LLM deterministic PR signal analyzer and anti-slop quality gate for open-source maintainers.**
 
 `prsignal` inspects pull requests and local Git diffs in milliseconds with **zero runtime dependencies** and **zero LLM API costs**. Instead of guessing whether a human or an AI wrote a PR, it surfaces concrete, verifiable risk and quality signals — **anti-slop, not anti-AI**.
@@ -50,25 +54,25 @@ jobs:
 ## Quick Start (Local CLI)
 
 ```bash
-# Inspect changes against main
-npx prsignal check --base main
+# Run directly from GitHub (no install required)
+npx github:95xp4qk8y5-code/prsignal check --base main
 
 # Inspect staged changes in gate mode (exits 1 on high/critical findings)
-npx prsignal check --staged --mode gate
+npx github:95xp4qk8y5-code/prsignal check --staged --mode gate
 
 # Output GitHub Markdown, JSON, or SARIF 2.1.0
-npx prsignal check --base main --format markdown
-npx prsignal check --base main --format json
-npx prsignal check --base main --format sarif --out prsignal.sarif
+npx github:95xp4qk8y5-code/prsignal check --base main --format markdown
+npx github:95xp4qk8y5-code/prsignal check --base main --format json
+npx github:95xp4qk8y5-code/prsignal check --base main --format sarif --out prsignal.sarif
 
 # Compare a PR patch against other local patches for duplication
-npx prsignal check --patch pr-108.patch --compare ./open-prs/
+npx github:95xp4qk8y5-code/prsignal check --patch pr-108.patch --compare ./open-prs/
 
 # Generate .prsignal.yml + GitHub Actions workflow
-npx prsignal init --workflow
+npx github:95xp4qk8y5-code/prsignal init --workflow
 
 # List all 16 deterministic rules
-npx prsignal rules
+npx github:95xp4qk8y5-code/prsignal rules
 ```
 
 ## Configuration (`.prsignal.yml`)
