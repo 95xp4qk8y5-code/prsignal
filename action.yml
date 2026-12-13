@@ -1,5 +1,5 @@
 name: "PR Signal — Deterministic PR Quality & Anti-Slop Gate"
-description: "Zero-LLM deterministic PR analyzer catching weakened tests, supply-chain edits, invisible Unicode, phantom paths, and duplicate PRs."
+description: "Zero-LLM deterministic PR quality & anti-slop gate catching weakened tests, supply-chain edits & hidden Unicode."
 author: "yyfnb"
 branding:
   icon: "shield"

@@ -10,7 +10,7 @@ import { runStubsAndSecretsRules } from "./rules/stubsAndSecrets.js";
 import { runTestWeakeningRules } from "./rules/testWeakening.js";
 import type { AnalyzeOptions, Finding, Severity, SignalReport, Verdict } from "./types.js";
 
-export const PRSIGNAL_VERSION = "0.1.1";
+export const PRSIGNAL_VERSION = "0.1.2";
 
 const SEVERITY_ORDER: Record<Severity, number> = {
   critical: 0,
