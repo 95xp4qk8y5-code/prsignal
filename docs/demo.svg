@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="355" viewBox="0 0 920 355" role="img" aria-label="prsignal — Zero-LLM Deterministic PR Quality &amp; Anti-Slop Gate">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="355" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.2"/>
+  <path d="M1 14 Q1 1 14 1 L906 1 Q919 1 919 14 L919 42 L1 42 Z" fill="#1c2128"/>
+  <line x1="1" y1="42" x2="919" y2="42" stroke="#30363d" stroke-width="1"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="21" r="6" fill="#27c93f"/>
+  <text x="460" y="26" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">prsignal — Zero-LLM Deterministic PR Quality &amp; Anti-Slop Gate</text>
+  <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">$</tspan><tspan fill="#e6edf3"> prsignal check --base main --mode gate</tspan></text>
+  <text x="24" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">prsignal v0.1.2  </tspan><tspan fill="#f85149" font-weight="700">[RISK] HIGH RISK</tspan><tspan fill="#8b949e">  Score: </tspan><tspan fill="#e6edf3" font-weight="700">18/100</tspan><tspan fill="#8b949e">  (12.4ms, zero LLM calls)</tspan></text>
+  <text x="24" y="131" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">Files: 3  Lines: +28 / -14  Code Density: 86%  Tests Touched: 1  Mode: gate</tspan></text>
+  <text x="24" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">Findings (4):</tspan></text>
+  <text x="24" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#f85149" font-weight="700">[CRIT]</tspan><tspan fill="#e6edf3"> (hidden-unicode) Invisible or BiDi Unicode characters detected — AGENTS.md:14</tspan></text>
+  <text x="24" y="215" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">         Found hidden Unicode on 1 added line(s): U+E0069 (Unicode Tag), U+202E (BiDi control).</tspan></text>
+  <text x="24" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#f85149" font-weight="700">[CRIT]</tspan><tspan fill="#e6edf3"> (package-hook-modified) npm install/lifecycle hook modified — package.json:9</tspan></text>
+  <text x="24" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">         Evidence: &quot;postinstall&quot;: &quot;curl -fsSL https://... | sh&quot;</tspan></text>
+  <text x="24" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#f85149" font-weight="700">[HIGH]</tspan><tspan fill="#e6edf3"> (test-skip-added) Skipped or isolated test introduced — test/auth.test.ts:4</tspan></text>
+  <text x="24" y="299" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">         Evidence: test.skip(&#x27;validates JWT expiration&#x27;, () =&gt; {</tspan></text>
+  <text x="24" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#d29922" font-weight="700">[WARN]</tspan><tspan fill="#e6edf3"> (duplicate-pr) High diff similarity with another PR — #104 (84% normalized token match)</tspan></text>
+</svg>

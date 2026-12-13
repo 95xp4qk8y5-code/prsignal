@@ -1,10 +1,13 @@
 # prsignal
 
 [![CI](https://github.com/95xp4qk8y5-code/prsignal/actions/workflows/ci.yml/badge.svg)](https://github.com/95xp4qk8y5-code/prsignal/actions/workflows/ci.yml)
+[![Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-prsignal-2ea44f?logo=github)](https://github.com/marketplace/actions/pr-signal-deterministic-pr-quality-anti-slop-gate)
 [![Release](https://img.shields.io/github/v/release/95xp4qk8y5-code/prsignal)](https://github.com/95xp4qk8y5-code/prsignal/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 **Zero-LLM deterministic PR signal analyzer and anti-slop quality gate for open-source maintainers.**
+
+![prsignal terminal demo](./docs/demo.svg)
 
 `prsignal` inspects pull requests and local Git diffs in milliseconds with **zero runtime dependencies** and **zero LLM API costs**. Instead of guessing whether a human or an AI wrote a PR, it surfaces concrete, verifiable risk and quality signals — **anti-slop, not anti-AI**.
 
