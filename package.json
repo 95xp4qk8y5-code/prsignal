@@ -1,0 +1,62 @@
+{
+  "name": "prsignal",
+  "version": "0.1.0",
+  "description": "Zero-LLM deterministic PR signal analyzer and anti-slop quality gate for open-source maintainers (CLI + GitHub Action).",
+  "keywords": [
+    "github-action",
+    "pull-request",
+    "code-review",
+    "open-source",
+    "anti-slop",
+    "static-analysis",
+    "security",
+    "sarif",
+    "maintainer-tools",
+    "cli"
+  ],
+  "homepage": "https://github.com/95xp4qk8y5-code/prsignal#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/95xp4qk8y5-code/prsignal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/95xp4qk8y5-code/prsignal/issues"
+  },
+  "license": "MIT",
+  "author": "yyfnb",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "prsignal": "./dist/cli.mjs"
+  },
+  "main": "./dist/index.mjs",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist/cli.mjs",
+    "dist/index.mjs",
+    "dist/types/**/*.d.ts",
+    "dist/action.mjs",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "check:self": "node dist/cli.mjs check --help"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}

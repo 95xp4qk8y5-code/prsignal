@@ -1,0 +1,15 @@
+# prsignal self-dogfooding configuration
+mode: advisory
+
+trusted_authors:
+  - dependabot[bot]
+  - renovate[bot]
+
+ignore_paths:
+  - package-lock.json
+  - dist/**
+
+thresholds:
+  min_lines_for_noise_check: 50
+  max_noise_ratio: 0.7
+  min_code_lines_for_untested: 150

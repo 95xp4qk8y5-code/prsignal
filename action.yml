@@ -1,0 +1,52 @@
+name: "PR Signal — Deterministic PR Quality & Anti-Slop Gate"
+description: "Zero-LLM deterministic PR analyzer catching weakened tests, supply-chain edits, invisible Unicode, phantom paths, and duplicate PRs."
+author: "yyfnb"
+branding:
+  icon: "shield"
+  color: "blue"
+
+inputs:
+  github-token:
+    description: "GitHub token with pull-requests:write (and contents:read) permissions."
+    required: false
+    default: ${{ github.token }}
+  mode:
+    description: "Policy mode: 'advisory' (comment only, never fail) or 'gate' (fail on high/critical findings)."
+    required: false
+    default: "advisory"
+  config:
+    description: "Path to .prsignal.yml or .prsignal.json configuration file."
+    required: false
+    default: ""
+  comment:
+    description: "Post or update a sticky PR summary comment ('true' or 'false')."
+    required: false
+    default: "true"
+  check-duplicates:
+    description: "Compare diff similarity against other open PRs ('true' or 'false')."
+    required: false
+    default: "true"
+  sarif-file:
+    description: "Optional file path to write a SARIF 2.1.0 report."
+    required: false
+    default: ""
+  trusted-authors:
+    description: "Comma-separated list of GitHub logins exempt from gating."
+    required: false
+    default: ""
+
+outputs:
+  score:
+    description: "Deterministic PR signal score (0-100)."
+  verdict:
+    description: "Verdict label (HIGH_SIGNAL, REVIEW_ADVISED, NEEDS_ATTENTION, HIGH_RISK, EXEMPT)."
+  findings-count:
+    description: "Total number of findings reported."
+  high-risk-count:
+    description: "Count of high and critical severity findings."
+  sarif-path:
+    description: "Path to generated SARIF report, if requested."
+
+runs:
+  using: "node20"
+  main: "dist/action.mjs"
